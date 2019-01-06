@@ -5,4 +5,4 @@
 As of version 2.0, ANL is Godot 3.1 compatible.
 
 # Getting Started
-* [Setting Up Visual Noise](https://github.com/bitwes/Gut/wiki/Setting-Up-Visual-Noise)
+* [Setting Up Visual Noise](https://github.com/Xrayez/godot-anl/wiki/Setting-Up-Visual-Noise)
