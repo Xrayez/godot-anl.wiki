@@ -5,4 +5,7 @@
 As of version 2.0, ANL is Godot 3.1 compatible.
 
 # Getting Started
+
+## Visual Noise
 * [Setting Up Visual Noise](https://github.com/Xrayez/godot-anl/wiki/Setting-Up-Visual-Noise)
+* [Creating and Editing Component Nodes](https://github.com/Xrayez/godot-anl/wiki/Creating-and-Editing-Component-Nodes)
