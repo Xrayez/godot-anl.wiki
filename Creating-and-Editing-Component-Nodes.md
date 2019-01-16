@@ -32,7 +32,7 @@ Add, connect, and rename them like this:
 
 ![define_input_nodes](https://user-images.githubusercontent.com/17108460/50842752-09038000-1370-11e9-839d-b2ff65f8c6bb.PNG)
 
-If you go back to the main component now, the previously edited component node should have named input ports. Other nodes can be connected to those ports, but default values can always be edited alone. Define port values as they were before:
+If you go back to the main component now, the edited component node should have named input ports. Other nodes can be connected to these ports, but default values can always be edited alone. Define port values as they were before refactoring
 
 ![component_result](https://user-images.githubusercontent.com/17108460/50842758-0b65da00-1370-11e9-8a11-695423cf3f0d.PNG)
 
