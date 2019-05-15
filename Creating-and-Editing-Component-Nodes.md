@@ -32,8 +32,12 @@ Add, connect, and rename them like this:
 
 ![define_input_nodes](https://user-images.githubusercontent.com/17108460/50842752-09038000-1370-11e9-839d-b2ff65f8c6bb.PNG)
 
-If you go back to the main component now, the edited component node should have named input ports. Other nodes can be connected to these ports, but default values can always be edited alone. Define port values as they were before refactoring
+If you go back to the main component now, the edited component node should have named input ports. Other nodes can be connected to these ports, but default values can always be edited alone. Define port values as they were before refactoring:
 
 ![component_result](https://user-images.githubusercontent.com/17108460/50842758-0b65da00-1370-11e9-8a11-695423cf3f0d.PNG)
+
+Oftentimes, when you're in a deep experimental noise creation, you don't really care about making your noise modular, but at some point the nodes pile up quickly. While it's possible to create a component node individually, there a way to quickly turn a connected chain of nodes (or selected group of nodes) into a node component. This allows for convenient refactoring of nodes:
+
+![component-make-from-nodes](https://user-images.githubusercontent.com/17108460/57797637-880c2900-7753-11e9-98b8-198fa7f61982.gif)
 
 Other workflows are possible, like creating a new component beforehand and editing it right there.
